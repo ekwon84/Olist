@@ -2,6 +2,8 @@
 
 AI agents analyze data from a Brazilian online marketplace. Some get a written workflow (a "skill") from an [earlier project](https://github.com/ekwon84/Iowa); others do not. Judges who do not know which is which score the work.
 
+**Short on time? Read the [one-page brief](BRIEF.md).**
+
 ## Result
 
 With the skill, a small AI model scored **about twice as high**: 12.4 of 22 points on average, against 6.2 without it (five runs each, blind judging, p = 0.016). It also used 53% more tokens.
@@ -20,6 +22,7 @@ About two thirds of the gain came from finding data problems, all of it on the t
 
 | Path | What it holds |
 |---|---|
+| `BRIEF.md` | One-page summary of the project |
 | `skill/SKILL.md` | The skill being tested, frozen at one version |
 | `.claude/agents/test-analyst.md` | The agent used for every run |
 | `v1/` | Plan, questions, answer key, practice runs, log and conclusion |
