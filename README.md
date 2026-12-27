@@ -8,7 +8,7 @@ AI agents analyze data from a Brazilian online marketplace. Some get a written w
 |---|---|---|---|
 | [v1](v1/LOG.md) | Six fixed questions | Closed | Too easy: both practice runs got everything right, so it could not measure the skill |
 | [v2](v2/LOG.md) | Open-ended brief on data with planted problems | Closed | Still too easy: practice runs without the skill averaged 84%, above the 80% limit |
-| [v3](v3/LOG.md) | Same as v2, on a smaller model | Practice runs under way | No results yet |
+| [v3](v3/LOG.md) | Same as v2, on a smaller model | Scored runs under way | No results yet; passed the difficulty check at 48% |
 
 ## What is here
 
