@@ -7,7 +7,7 @@ AI agents analyze data from a Brazilian online marketplace. Some get a written w
 | Version | Test | Status | What it showed |
 |---|---|---|---|
 | [v1](v1/LOG.md) | Six fixed questions | Closed | Too easy: both practice runs got everything right, so it could not measure the skill |
-| [v2](v2/TEST_PLAN.md) | Open-ended brief on data with planted problems | Data built and checked; scoring guide awaiting approval | No results yet |
+| [v2](v2/TEST_PLAN.md) | Open-ended brief on data with planted problems | Data built and checked; scoring guide frozen; practice runs next | No results yet |
 
 ## What is here
 
