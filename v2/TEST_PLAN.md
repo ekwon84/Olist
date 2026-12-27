@@ -1,6 +1,6 @@
 # v2 test plan: an open-ended brief on flawed data
 
-**Status: draft for approval.** Nothing has been built or run.
+**Status: approved by the author on 2026-12-27.** Progress is in `LOG.md`.
 
 ## Question
 

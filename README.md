@@ -7,7 +7,7 @@ AI agents analyze data from a Brazilian online marketplace. Some get a written w
 | Version | Test | Status | What it showed |
 |---|---|---|---|
 | [v1](v1/LOG.md) | Six fixed questions | Closed | Too easy: both practice runs got everything right, so it could not measure the skill |
-| [v2](v2/TEST_PLAN.md) | Open-ended brief on data with planted problems | Plan awaiting approval | No results yet |
+| [v2](v2/TEST_PLAN.md) | Open-ended brief on data with planted problems | Data built and checked; scoring guide awaiting approval | No results yet |
 
 ## What is here
 
@@ -16,6 +16,6 @@ AI agents analyze data from a Brazilian online marketplace. Some get a written w
 | `skill/SKILL.md` | The skill being tested, frozen at one version |
 | `.claude/agents/test-analyst.md` | The agent used for every run |
 | `v1/` | Plan, questions, answer key, practice runs, log and conclusion |
-| `v2/` | Plan for the harder test |
+| `v2/` | Plan, task, scoring guide, planted problems and log for the harder test |
 
 **Data:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), not included here.
