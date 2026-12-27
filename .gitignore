@@ -1,0 +1,5 @@
+# Raw data is not redistributed; download it from Kaggle
+*.csv
+*.zip
+*.duckdb
+.env
