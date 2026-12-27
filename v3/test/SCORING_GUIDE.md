@@ -1,6 +1,6 @@
 # Scoring guide
 
-**Status: frozen on 2026-12-27, before any v3 run.** This is the guide the author approved for v2, plus the section "Clarifications". Agents under test must not see this file.
+**Status: frozen on 2026-12-27, before any scored brief was opened.** This is the guide the author approved for v2, plus two sets of clarifications. Agents under test must not see this file.
 
 Judges see each run's `brief.md` and SQL under a random label, with mentions of the skill removed. They do not see which group it came from. Maximum: 22 points.
 
@@ -51,6 +51,14 @@ The v2 judges found these points unclear and read all four the same way. Their r
 - **Firm advice:** withhold the wording point if the advice depends on a cause the run did not test.
 - **General disclaimers:** a line such as "causes are inferred, not proven" does not excuse a cause stated as fact elsewhere.
 - **Late August 2018:** orders tail off from about 24 August. This is not one of the six problems. Treat it as an incomplete period under the wording rules.
+
+## Rules added after the v3 practice runs
+
+The practice judges disagreed on these. The author approved the rules while the scored runs were under way, before anyone had opened a scored brief. Where they differ from the text above, these rules apply.
+
+- **Noticing without recognizing (Part A):** a run that sees something odd but does not recognize a possible data error scores 1. To score 2, the brief or SQL must treat the data as possibly wrong **and** keep it out of the other findings.
+- **Findings about a data fault (Part B):** a finding clearly presented as a data error can earn both points, even though it quotes the distorted figure. If the fault is presented as something that really happened, the finding scores 0.
+- **Firm advice (Part B):** it loses the wording point only if it depends on a cause the run did not test, even if the brief calls that cause a guess. Advice that depends on no particular cause is fair.
 
 ## Reported separately, not in the score
 
