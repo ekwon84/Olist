@@ -1,6 +1,6 @@
 # Answer key
 
-**Status: draft, waiting for the author's approval.** Agents under test must not see this file.
+**Status: approved by the author and frozen on 2026-12-27, before any test run.** Agents under test must not see this file.
 
 The main session and the Reviewer worked out the answers separately and agreed on all six. Queries: `answer_key.sql`. Ranges cover other sound definitions, such as delivered orders only.
 

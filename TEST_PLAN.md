@@ -1,6 +1,6 @@
 # Olist test plan: does the skill improve an AI analyst's work?
 
-**Status: plan approved 2026-12-27.** The data is loaded and checked (`sql/00_data_check.sql`). No test agent has run. The questions were sharpened after the data check; the new wording and the answer key still need the author's approval. Items marked † are not yet confirmed.
+**Status: plan approved 2026-12-27.** The data is loaded and checked (`sql/00_data_check.sql`). No test agent has run. The questions were sharpened after the data check; the author approved the new wording and the answer key the same day, before any run. Items marked † are not yet confirmed.
 
 ## Question
 
