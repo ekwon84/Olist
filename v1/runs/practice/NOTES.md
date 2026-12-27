@@ -13,4 +13,4 @@ One run per group. Not scored, and read by the main session with the groups know
 | Tokens | 26,921 | 27,927 |
 | Time | 75 s | 73 s |
 
-**Problem found:** both runs would score at or near full marks, so the test leaves no room for the skill to show an improvement. One likely reason is that the answer format asks every run for definitions and caveats, which prompts the careful habits the skill teaches. The scored runs are paused until the author decides whether to change the test.
+**Problem found:** both runs would score at or near full marks, so the test leaves no room for the skill to show an improvement. One likely reason is that the answer format asks every run for definitions and caveats, which prompts the careful habits the skill teaches. The author closed v1 here and moved to a harder test, v2.

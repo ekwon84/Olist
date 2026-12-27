@@ -1,6 +1,6 @@
 # Olist test plan: does the skill improve an AI analyst's work?
 
-**Status: plan approved 2026-12-27.** The data is loaded and checked (`sql/00_data_check.sql`). One practice run per group is done (`runs/practice/NOTES.md`). Both got everything right, so the scored runs are paused while the author decides whether to make the test harder. The questions were sharpened after the data check; the author approved the new wording and the answer key the same day, before any run. Items marked † are not yet confirmed.
+**Status: closed on 2026-12-27 after the practice runs.** The six scored runs were never done, because the test proved too easy. See `LOG.md`. The rest of this plan is kept as written before closing. Items marked † were not confirmed.
 
 ## Question
 
@@ -20,7 +20,7 @@ Brazilian E-Commerce Public Dataset by Olist (Kaggle). 99,441 orders from Septem
 
 - Each run is a fresh agent that answers all six questions once, using SQL in DuckDB.
 - One practice run per version comes first, to fix unclear instructions. Practice runs are not scored.
-- **Keeping the baseline clean:** the skill is also installed on the author's Claude account, so sessions can load it by themselves. Both groups therefore use the same agent type (`test-analyst`), which has no tool for loading skills. The skill group gets the frozen `skill/SKILL.md` as a file in its folder; the baseline does not. Each run's log is searched to confirm this. The test therefore measures the skill's content, not whether Claude loads it by itself.
+- **Keeping the baseline clean:** the skill is also installed on the author's Claude account, so sessions can load it by themselves. Both groups therefore use the same agent type (`test-analyst`), which has no tool for loading skills. The skill group gets the frozen `../skill/SKILL.md` as a file in its folder; the baseline does not. Each run's log is searched to confirm this. The test therefore measures the skill's content, not whether Claude loads it by itself.
 - No agent under test can see this plan, the answer key or another run.
 
 ## Questions
@@ -79,7 +79,7 @@ All six scores are published whatever the result. Time and tokens per run are re
 1. ~~Approve this plan.~~ Done.
 2. ~~Create the repository and upload the data.~~ Done.
 3. ~~Check the data; adjust questions if needed.~~ Done, except the license.
-4. ~~Add the Iowa "minis" lesson to the skill and freeze it~~ (`skill/SKILL.md`). Done.
+4. ~~Add the Iowa "minis" lesson to the skill and freeze it~~ (`../skill/SKILL.md`). Done.
 5. Write, review and freeze the answer key.
 6. Practice runs, then scored runs.
 7. Blind scoring, then the write-up and its review.
