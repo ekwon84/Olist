@@ -1,6 +1,6 @@
 # v2 test plan: an open-ended brief on flawed data
 
-**Status: approved by the author on 2026-12-27.** Progress is in `LOG.md`.
+**Status: closed on 2026-12-27 at the difficulty check.** The scored runs were never done. See `LOG.md`. The rest of this plan is kept as approved.
 
 ## Question
 
