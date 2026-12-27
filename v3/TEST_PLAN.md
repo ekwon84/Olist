@@ -1,6 +1,6 @@
 # v3 test plan: the same test on a smaller model
 
-**Status: started on 2026-12-27.** Progress is in `LOG.md`.
+**Status: finished on 2026-12-27.** The result is in `RESULTS.md`.
 
 ## Question
 

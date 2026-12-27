@@ -1,0 +1,12 @@
+run,group,tokens,seconds,note
+run_01,baseline,48560,114,
+run_03,baseline,45757,106,
+run_04,baseline,45610,109,
+run_05,baseline,57420,134,
+run_07,baseline,38671,94,
+run_06,skill,60292,150,
+run_08,skill,88180,231,
+run_09,skill,69314,181,replacement
+run_10,skill,60770,161,
+run_11,skill,82153,217,
+run_02,skill,80338,265,replaced; not in the averages

@@ -3,3 +3,6 @@
 *.zip
 *.duckdb
 .env
+
+# Scores and run records are results, not source data
+!v3/judging/*.csv
