@@ -1,7 +1,7 @@
 -- Question: does the data match the assumptions in TEST_PLAN.md?
 -- Engine: DuckDB, with one table per Olist CSV file.
 
--- 1. customer_id is new for every order; customer_unique_id identifies the person.
+-- 1. customer_id is new for every order, while customer_unique_id identifies the person.
 SELECT COUNT(DISTINCT customer_id) AS customer_ids, COUNT(DISTINCT customer_unique_id) AS customers
 FROM customers;
 

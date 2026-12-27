@@ -44,13 +44,13 @@ Written and frozen **before** any scored run.
 
 1. The main session works out each answer in SQL, with definitions and an accepted range.
 2. The Reviewer works out the same answers separately, without seeing the first set.
-3. Any difference is resolved before freezing. The author approves the final key.
+3. Both sets agreed on all six questions (2026-12-27). The author approves the final key.
 
 ## Scoring: 4 points per question, 24 per run
 
 | Points | Test | Scored by |
 |---|---|---|
-| 2 | Main number falls in the accepted range (1 if the method is right but the number is slightly off) | Script |
+| 2 | Headline figures fall in the accepted range (1 point each where a question has two) | Script |
 | 1 | Trap avoided, or flagged | Blind judge |
 | 1 | Wording goes no further than the evidence | Blind judge |
 

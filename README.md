@@ -8,6 +8,7 @@ Six AI agents answer the same six questions about a Brazilian online marketplace
 |---|---|
 | `TEST_PLAN.md` | The design, scoring and decision rule |
 | `test/QUESTIONS.md` | The questions, as the agents see them |
+| `test/ANSWER_KEY.md`, `test/answer_key.sql` | Accepted answers and scoring rules (draft) |
 | `skill/SKILL.md` | The frozen skill being tested |
 | `.claude/agents/test-analyst.md` | The agent used for every run |
 | `sql/00_data_check.sql` | Checks behind the plan |
